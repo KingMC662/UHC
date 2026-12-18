@@ -1,0 +1,72 @@
+# ===== TBRK UHC =====
+
+# solo / team
+mode: team
+team-size: 4
+min-players: 2
+
+# World tempat game berlangsung
+world: world
+
+# Lobby: atur dengan /uhc setlobby (kalau kosong, pakai spawn world pertama)
+# lobby:
+#   world: world
+#   x: 0.5
+#   y: 100
+#   z: 0.5
+#   yaw: 0
+#   pitch: 0
+
+# Semua waktu dalam MENIT (bisa diubah lewat /uhc settime)
+times:
+  grace: 10            # PvP mati selama ini
+  border-start: 20     # border mulai menyempit di menit ke-
+  border-duration: 30  # lama menyempit sampai ukuran akhir
+  deathmatch: 60       # deathmatch di menit ke-
+
+border:
+  start-size: 2000     # diameter awal (blok)
+  final-size: 100      # diameter akhir (blok)
+  damage: 1.0
+  damage-buffer: 2.0
+
+scatter:
+  min-distance: 100
+  countdown-seconds: 5
+
+end-delay-seconds: 10  # jeda setelah pemenang diumumkan sebelum ke lobby
+
+team-invite-expire-seconds: 60
+
+golden-head:
+  start-amount: 3
+  drop-on-death: true
+  regen-seconds: 9
+  regen-amplifier: 1       # 1 = Regeneration II
+  absorption-seconds: 120
+  absorption-amplifier: 1  # 1 = 4 hati absorption
+  food: 4
+  # Opsional: texture base64 supaya kepala terlihat emas
+  texture: ""
+
+features:
+  always-on: false         # true = fitur CutClean/Timber/apple aktif terus (untuk tes)
+  cutclean: true           # ore langsung jadi ingot
+  timber: true             # sekali tebang, satu pohon tumbang
+  timber-max-logs: 250
+  timber-break-leaves: true  # daun ikut hancur seketika
+  apple-chance: 0.05       # peluang tambahan apel per daun (vanilla sekitar 0.005)
+  apple-all-leaves: false  # false = hanya oak & dark oak
+
+# Judul scoreboard + tab (merah keputihan mengkilat)
+animation:
+  text: "TBRK UHC"
+  style: shine             # shine / pulse / typewriter / static
+  speed-ticks: 2
+  color-start: "#FF1A1A"
+  color-end: "#FFB0B0"
+  shine-width: 2
+  gap-frames: 20
+
+tab:
+  footer: "<gray>Selamat bermain!"

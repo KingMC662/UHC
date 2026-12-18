@@ -1,0 +1,16 @@
+name: TBRKUHC
+version: 1.0.0
+main: me.tbrk.uhc.TBRKUHC
+api-version: '1.21.11'
+description: TBRK UHC - Ultra Hardcore untuk Paper
+commands:
+  uhc:
+    description: Command utama TBRK UHC
+    usage: /uhc help
+  team:
+    description: Command tim UHC
+    usage: /team <create|invite|accept|deny|leave|list>
+permissions:
+  uhc.admin:
+    description: Akses command admin UHC
+    default: op
